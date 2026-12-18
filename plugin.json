@@ -1,0 +1,17 @@
+{
+  "name": "pmg-pricing-packaging-tier-design",
+  "displayName": "Designing SaaS Pricing Tiers, Value Metrics, and Paywalls (Thiết kế các gói giá SaaS, thước đo giá trị và điểm đặt Paywall)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-pricing-packaging-tier-design",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing SaaS Pricing Tiers, Value Metrics, and Paywalls | Thiết kế các gói giá SaaS, thước đo giá trị và điểm đặt Paywall - Xây dựng cấu trúc giá và đóng gói sản phẩm SaaS mạch lạc",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-pricing-packaging-tier-design (Thiết kế các gói giá SaaS, thước đo giá trị và điểm đặt Paywall) to my current task",
+    "Validate inputs and checklist for pmg-pricing-packaging-tier-design"
+  ]
+}
